@@ -1,6 +1,11 @@
 # Plugins
 We have a great collection of frequently used plugins here: https://github.com/EarthPeople/3rd-party-wp-plugins
 
+## Base plugins
+Close to always needed and therefore good to add to any site.
+- [Simple History](https://wordpress.org/plugins/simple-history/)
+- [Regenerate Thumbnails](https://sv.wordpress.org/plugins/regenerate-thumbnails/)
+
 # Standards
 - [PSR-2](http://www.php-fig.org/psr/psr-2/)
 
