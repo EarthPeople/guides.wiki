@@ -1,4 +1,4 @@
-Welcome to the guides wiki!
+# Welcome to the guides wiki!
 
-# Guidelines to the guidelines
+## Guidelines to the guidelines
 Don't know yet but.. Try to keep some structure in the files. Like, well-sorted headlines and things like that. Also, don't be afraid to branch out and create new pages. Good luck!
