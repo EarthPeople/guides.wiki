@@ -9,4 +9,4 @@
 
 # Linting
 - [postcss-bem-linter](https://github.com/postcss/postcss-bem-linter)
-- [stylelint](https://github.com/stylelint/stylelint), view [example here](css/.stylelintrc)
+- [stylelint](https://github.com/stylelint/stylelint), view [example here](../css/.stylelintrc)
