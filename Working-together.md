@@ -2,10 +2,10 @@
 Try to set the "rules of coding" from the start to avoid any confusion. 
 
 ## Talk about it.
-Don't always clone your last repo and use the same old standards. Talk with your colleagues.
+Don't always clone your last repo and use the same old standards. Talk with your colleagues. Talk with your client.
 
 ## Version Control
-Use Git.
+Use [Git](https://github.com/EarthPeople/guides/wiki/Git).
 
 ## EditorConfig
 Set up a shared [EditorConfig](https://github.com/EarthPeople/guides/wiki/Tools#config) and code linters and set up the project guidelines they way you all want to work.
