@@ -1,3 +1,6 @@
+# Plugins
+We have a great collection of frequently used plugins here: https://github.com/EarthPeople/3rd-party-wp-plugins
+
 # Standards
 - [PSR-2](http://www.php-fig.org/psr/psr-2/)
 
