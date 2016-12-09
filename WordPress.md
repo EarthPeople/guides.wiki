@@ -2,7 +2,7 @@
 We have a great collection of frequently used plugins here: https://github.com/EarthPeople/3rd-party-wp-plugins
 
 ## Base plugins
-Kind of always needed and therefore good to add to any site.
+Kind of always needed and therefor good to add to any site.
 - [Simple History](https://wordpress.org/plugins/simple-history/)
 - [Regenerate Thumbnails](https://sv.wordpress.org/plugins/regenerate-thumbnails/)
 
