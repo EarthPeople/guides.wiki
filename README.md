@@ -8,7 +8,7 @@ When working with WordPress try to include a readme for every theme (or include 
 # Build tools
 Please include a separate readme on how to work with your build tool.
 
-Generally every readme should include:
+In general every readme should include:
 
 - Description
 - Requirements
