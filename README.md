@@ -1,1 +1,3 @@
-Please include a readme for every project.
+Please include a readme for **every** project.
+
+# WordPress
