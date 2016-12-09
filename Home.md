@@ -1,4 +1,4 @@
-# Welcome to the guides wiki!
+# Welcome to the Earth People code wiki!
 Here's where we'll try to write down how to work with each other.
 
 ## Guidelines to the guidelines
