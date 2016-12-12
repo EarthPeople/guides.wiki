@@ -1,13 +1,12 @@
 # HTML
 
-## a11y
-Read more here: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques  
-And about common mistakes here: https://github.com/EarthPeople/guides/wiki/Markup
+## [a11y](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques  )
 ```html
 <main role="main" aria-labelledby="main-title">
   <h1 id="main-title">This is the stuff!</h1>
 </main>
 ```
+A good read on common mistakes using `aria`-attributes: https://github.com/EarthPeople/guides/wiki/Markup
 
 ## [Schema.org](http://schema.org/)
 Markup content for search engines, screen readers and other smart software crawlers.
