@@ -1,10 +1,10 @@
 # HTML
 
 ## [a11y](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques)
-
+Read more here: https://github.com/GoogleChrome/accessibility-developer-tools/wiki/Audit-Rules
 ```html
 <main role="main" aria-labelledby="main-title">
-  <h1>This is the stuff!</h1>
+  <h1 id="main-title">This is the stuff!</h1>
 </main>
 ```
 
