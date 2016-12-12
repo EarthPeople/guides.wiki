@@ -1,7 +1,8 @@
 # HTML
 
-## [a11y](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques)
-Read more here: https://github.com/GoogleChrome/accessibility-developer-tools/wiki/Audit-Rules
+## a11y
+Read more here: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques
+And about common mistakes here: https://github.com/EarthPeople/guides/wiki/Markup
 ```html
 <main role="main" aria-labelledby="main-title">
   <h1 id="main-title">This is the stuff!</h1>
