@@ -3,9 +3,20 @@
 - [SUIT CSS](https://github.com/suitcss/suit/blob/master/doc/naming-conventions.md)
 
 # Preprocessors
-- [PostCSS](https://github.com/postcss/postcss)
-- [SASS](http://sass-lang.com/)
-- [Stylus](http://stylus-lang.com/)
+
+## [PostCSS](https://github.com/postcss/postcss)
+PostCSS does nothing from the start, but using its more than [200 plugins](https://github.com/postcss/postcss/blob/master/docs/plugins.md) it lets you write CSS the way you want.
+Some great plugins are:
+- autoprefixer
+- postcss-bem-linter
+- postcss-calc
+- postcss-color-function
+- postcss-css-variables
+- postcss-import
+- postcss-reporter
+- stylelint
+
+##[SASS](http://sass-lang.com/)
 
 # Linting
 ## [postcss-bem-linter](https://github.com/postcss/postcss-bem-linter)
