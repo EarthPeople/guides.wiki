@@ -12,8 +12,7 @@ Follow these steps in order to create a more secure installation of WordPress.
 
 # Project setup
 ## [Bedrock](https://github.com/roots/bedrock)
-Modern WordPress stack that helps with great project structure and security.
-@vincentorback gillar, fråga om intresserad 👍 
+Modern WordPress stack that helps with great project structure and security. Isolated web root, manage dependencies with Composer, easy .env configuration etc. @vincentorback gillar, fråga om intresserad 👍 
 
 # Plugins
 We have a great collection of frequently used plugins here: https://github.com/EarthPeople/3rd-party-wp-plugins
