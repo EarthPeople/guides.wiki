@@ -15,7 +15,7 @@ Decide on your CSS, JavaScript, PHP standards. What lint-software are you using?
 
 
 # Finishing a new project
-Dont forgot to...
+Dont forget to...
 - Check that your [README](https://github.com/EarthPeople/guides/wiki/README) is up to date.
 - Test the website performance and fix anything slow and heavy.
 - 🍾 
