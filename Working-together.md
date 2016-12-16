@@ -1,5 +1,5 @@
 # Setting up a new project
-Try to set the "rules of coding" from the start to avoid any confusion. 
+Try to set the "rules of coding" from the start to avoid any confusion. There is no "one way" here at Earth People. Every project will be a slightly bit different. One standard for all projects is not the way, but having a standard in a project is!
 
 ## Talk about it.
 Don't always clone your last repo and use the same old standards. Talk with your colleagues. Talk with your client.
