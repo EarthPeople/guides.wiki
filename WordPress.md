@@ -8,6 +8,7 @@ Follow these steps in order to create a more secure installation of WordPress.
 2. Username of admin should be `earthpeople` then generate password with 1password and save it in the shared EP vault. 
 3. Create your own user account (username `firstname`) that you use regularly, with your own secure password.
 4. Install [WP Limit Login Attempts](https://sv.wordpress.org/plugins/wp-limit-login-attempts/).
+5. Replace WP's outdated MD5-based password hashing with the modern and secure [bcrypt](https://github.com/roots/wp-password-bcrypt).
 
 # Project setup
 ## [Bedrock](https://github.com/roots/bedrock)
