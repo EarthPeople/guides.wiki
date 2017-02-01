@@ -10,7 +10,6 @@ Follow these steps in order to create a more secure installation of WordPress.
 3. Create your own user account (username `firstname`) that you use regularly, with your own secure password.
 4. Install [WP Limit Login Attempts](https://sv.wordpress.org/plugins/wp-limit-login-attempts/).
 
-
 # Plugins
 We have a great collection of frequently used plugins here: https://github.com/EarthPeople/3rd-party-wp-plugins
 
